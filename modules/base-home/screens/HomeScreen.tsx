@@ -10,10 +10,11 @@ import { SafeAreaView } from "react-native-safe-area-context";
 import { StatusBar } from "expo-status-bar";
 import { useNavigation } from "@react-navigation/native";
 import type { NativeStackNavigationProp } from "@react-navigation/native-stack";
-import { Search, Plus } from "lucide-react-native";
+import { Search, Plus, LogOut } from "lucide-react-native";
 import { useRecipeStore } from "../../../common/stores/useRecipeStore";
 import type { RootStackParamList } from "../../../common/navigation/AppNavigator";
 import { useRecipeFilters } from "../src/hooks/useRecipeFilters";
+import { useLogout } from "../../base-login/src/hooks/useLogout";
 import recipeTypes from "../../../common/constants/recipetypes.json";
 import RecipeCard from "../src/components/RecipeCard";
 import SavedRecipeItem from "../src/components/SavedRecipeItem";
@@ -22,6 +23,7 @@ export default function HomeScreen() {
   const recipes = useRecipeStore((state) => state.recipes);
   const loading = useRecipeStore((state) => state.loading);
   const savedRecipeIds = useRecipeStore((state) => state.savedRecipeIds);
+  const { handleLogout } = useLogout();
 
   const navigation =
     useNavigation<NativeStackNavigationProp<RootStackParamList>>();
@@ -42,7 +44,14 @@ export default function HomeScreen() {
     <SafeAreaView className="flex-1 bg-slate-100">
       <View className="gap-5 flex-1 px-5 pt-4">
         {/* Header */}
-        <Text className="text-3xl font-bold text-blue-600">Recipe Book</Text>
+        {/* Header */}
+        <View className="flex-row items-center justify-between">
+          <Text className="text-3xl font-bold text-blue-600">Recipe Book</Text>
+
+          <Pressable onPress={handleLogout} hitSlop={10}>
+            <LogOut size={24} color="#6B7280" />
+          </Pressable>
+        </View>
 
         <Text className="ml-2 text-base text-gray-500">
           What would you like to cook today?

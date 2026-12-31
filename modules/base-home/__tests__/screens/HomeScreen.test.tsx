@@ -1,12 +1,21 @@
 /// <reference types="jest" />
 
 import { act, fireEvent, render, screen } from "@testing-library/react-native";
+import { Alert } from "react-native";
+import { useAuthStore } from "../../../../common/stores/useAuthStore";
 import { useRecipeStore } from "../../../../common/stores/useRecipeStore";
 import type { Recipe } from "../../../../common/types/recipe";
 import HomeScreen from "../../screens/HomeScreen";
 import * as recipeFilters from "../../src/hooks/useRecipeFilters";
 
 const mockNavigate = jest.fn();
+const mockLogout = jest.fn<Promise<void>, []>();
+
+jest.mock("@react-native-async-storage/async-storage", () => ({
+  getItem: jest.fn(),
+  setItem: jest.fn(),
+  removeItem: jest.fn(),
+}));
 
 jest.mock("@react-navigation/native", () => ({
   useNavigation: () => ({ navigate: mockNavigate }),
@@ -22,6 +31,7 @@ jest.mock("lucide-react-native", () => {
   return {
     Search: () => null,
     Plus: () => React.createElement(Text, null, "Add recipe icon"),
+    LogOut: () => React.createElement(Text, null, "Logout icon"),
   };
 });
 
@@ -63,6 +73,9 @@ const recipes: Recipe[] = [
 
 beforeEach(() => {
   mockNavigate.mockClear();
+  mockLogout.mockReset();
+  mockLogout.mockResolvedValue(undefined);
+  useAuthStore.setState({ logout: mockLogout });
   useRecipeStore.setState({ recipes, loading: false, savedRecipeIds: [] });
 });
 
@@ -71,6 +84,47 @@ afterEach(() => {
 });
 
 describe("HomeScreen", () => {
+  it("asks for confirmation before logging out", async () => {
+    const alert = jest.spyOn(Alert, "alert").mockImplementation(() => {});
+    await render(<HomeScreen />);
+
+    await fireEvent.press(screen.getByText("Logout icon"));
+
+    expect(alert).toHaveBeenCalledWith(
+      "Logout",
+      "Are you sure you want to logout?",
+      expect.any(Array),
+    );
+    expect(mockLogout).not.toHaveBeenCalled();
+    const buttons = alert.mock.calls[0][2];
+    expect(buttons?.find((button) => button.text === "Cancel")?.style).toBe("cancel");
+    const confirm = buttons?.find((button) => button.text === "Logout");
+    expect(confirm?.style).toBe("destructive");
+    expect(confirm?.onPress).toBeDefined();
+    await act(async () => {
+      await confirm?.onPress?.();
+    });
+    expect(mockLogout).toHaveBeenCalledTimes(1);
+  });
+
+  it("reports logout failures", async () => {
+    const error = new Error("Logout failed");
+    const alert = jest.spyOn(Alert, "alert").mockImplementation(() => {});
+    const logError = jest.spyOn(console, "error").mockImplementation(() => {});
+    mockLogout.mockRejectedValueOnce(error);
+    await render(<HomeScreen />);
+
+    await fireEvent.press(screen.getByText("Logout icon"));
+    const confirm = alert.mock.calls[0][2]?.find((button) => button.text === "Logout");
+    expect(confirm?.onPress).toBeDefined();
+    await act(async () => {
+      await confirm?.onPress?.();
+    });
+
+    expect(logError).toHaveBeenCalledWith("Logout failed:", error);
+    expect(alert).toHaveBeenCalledWith("Error", "Unable to logout. Please try again.");
+  });
+
   it("shows loading instead of the recipe list", async () => {
     useRecipeStore.setState({ loading: true });
 
