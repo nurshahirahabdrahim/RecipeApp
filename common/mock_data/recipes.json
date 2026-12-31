@@ -1,0 +1,762 @@
+[
+    {
+        "id": "001",
+        "title": "Egg Sandwich",
+        "description": "Taste the creamy, fulfilling texture of eggs and mayonnaise in this simple, easy to assemble sandwich recipe!",
+        "typeId": "1",
+        "imageUri": "https://kewpie.assetz.my/20200324230119_egg_2_dbe5165cda.jpg",
+        "ingredients": [
+            "3 pcs eggs (hard-boiled)",
+            "2 slices bread",
+            "1/2 tsp salt",
+            "Pinch of black pepper ground",
+            "Fresh chopped parsley to garnish (optional)",
+            "2 tbsp mayonnaise"
+        ],
+        "steps": [
+            "Firstly, mash up the hard-boiled eggs with a fork into smaller pieces.",
+            "Next, add in salt, black pepper ground, parsley and mayonnaise. Mix well.",
+            "Serve the egg filling on the bread and it's ready to serve."
+        ],
+        "createdAt": "2026-12-31T04:05:14.000Z",
+        "updatedAt": "2026-12-31T04:05:14.000Z"
+    },
+    {
+        "id": "002",
+        "title": "Vegetarian Ramen",
+        "description": "Rustle up this warming veggie ramen in just 15 minutes. Think of it as healthy fast food – it's low-fat, low-calorie and low-cost as well.",
+        "typeId": "2",
+        "imageUri": "https://images.production.immediate.co.uk/volatile/sites/30/2022/07/Vegetarian-ramen-0c0831e.jpg?quality=90&webp=true&resize=440,400",
+        "ingredients": [
+            "80g pack instant noodles (look for an Asian brand with a flavour like sesame)",
+            "2 finely chopped spring onions",
+            "1/2 head pak choi",
+            "1 egg",
+            "1 tsp sesama seeds",
+            "chilli sause (to serve)"
+        ],
+        "steps": [
+            "Cook the noodles with the sachet of flavouring provided (or use stock instead of the sachet, if you have it).",
+            "Add the spring onions and pak choi for the final min.",
+            "Meanwhile, simmer the egg for 6 mins from boiling, run it under cold water to stop it cooking, then peel it. Toast the sesame seeds in a frying pan.",
+            "Tip the noodles and greens into a deep bowl, halve the boiled egg and place on top.",
+            "Sprinkle with sesame seeds, then drizzle with the sauce or sesame oil provided with the noodles, and chilli sauce, if using."
+        ],
+        "createdAt": "2026-12-31T04:05:14.000Z",
+        "updatedAt": "2026-12-31T04:05:14.000Z"
+    },
+    {
+        "id": "003",
+        "title": "Oreo Truffles",
+        "description": "Super quick and easy to make, then look no further! These creamy, delicious Oreo truffles only require 3 ingredients!",
+        "typeId": "4",
+        "imageUri": "https://i1.wp.com/www.mybigfathalalblog.com/wp-content/uploads/2019/01/OREO-TRUFFLES-06637.jpeg?zoom=2&resize=725%2C725",
+        "ingredients": [
+            "1 pack Oreos",
+            "2 tbsps cream cheese",
+            "1 bar (150g) cooking chocolate"
+        ],
+        "steps": [
+            "Crush Oreos until you have fine crumbs using a blender or by hand. Set aside 1 tbsp crumbs for decorating later.",
+            "Add the cream cheese to Oreo crumbs and mix until everything is fully combined.",
+            "Roll the Oreo and cheese mixture into bitesize balls.",
+            "Place these on a tray lined with greaseproof paper.",
+            "Put them in the fridge to harden for about 20 mins (or 10 mins in the freezer if you're running out of time).",
+            "Once the truffles have hardened, coat them in melted chocolate and sprinkle on Oreo crumbs while the chocolate is still wet.",
+            "Keep them in the fridge until serving."
+        ],
+        "createdAt": "2026-12-31T04:05:14.000Z",
+        "updatedAt": "2026-12-31T04:05:14.000Z"
+    },
+    {
+        "id": "004",
+        "title": "Strawberry Mousse",
+        "description": "Make this strawberry mousse using just three ingredients. With a purée at the base, it's topped with a creamy mousse for a stunning yet simple summer",
+        "typeId": "4",
+        "imageUri": "https://i1.wp.com/www.mybigfathalalblog.com/wp-content/uploads/2017/06/img_1921.jpg",
+        "ingredients": [
+            "1 tin condensed milk (400g)",
+            "1/4 cup lemon juice",
+            "2 tbsp icing sugar",
+            "300g strawberries",
+            "250g cottage cheese",
+            "500ml whipping cream",
+            "1 tsp vanilla essence"
+        ],
+        "steps": [
+            "Blend the condensed milk, lemon juice, icing sugar, strawberries and cottage cheese together.",
+            "Add 1tsp of vanilla essence to the cream and whip until medium to stiff peaks form.",
+            "Fold about 2/3 of the cream into the strawberry mixture.",
+            "Divide the mixture into serving dishes.",
+            "Pipe the remaining 1/3 on top and decorate with strawberries."
+        ],
+        "createdAt": "2026-12-31T04:05:14.000Z",
+        "updatedAt": "2026-12-31T04:05:14.000Z"
+    },
+    {
+        "id": "005",
+        "title": "Shakshuka",
+        "description": "Super versatile and you can have it at any time of the day! It’s traditionally made at breakfast time with slices of warm bread, although you could opt for a healthy dinner and have it with a salad!",
+        "typeId": "1",
+        "imageUri": "https://i1.wp.com/www.mybigfathalalblog.com/wp-content/uploads/2017/06/shakshuka.jpg",
+        "ingredients": [
+            "1 tbsp olive oil",
+            "1/2 medium brown or white onion, peeled and diced",
+            "1 clove garlic chopped/ 1 tbsp garlic paste",
+            "1 green or red pepper, chopped",
+            "1 tin chopped tomatoes (400g)",
+            "1 tbsp tomato paste",
+            "2 tsp chili powder",
+            "1 tsp cumin",
+            "Pinch of cayenne pepper",
+            "4 eggs",
+            "Fresh chopped parsley to garnish (optional)"
+        ],
+        "steps": [
+            "Start by heating a large skillet on medium and slowly add olive oil.",
+            "Add the chopped onions and sauté for a few minutes.",
+            "Add the garlic and sauté till mixture is fragrant.",
+            "Add the chopped pepper and sauté for around 5 minutes until softened.",
+            "Next, stir in the chopped tomatoes and spices for around 7 minutes until the mixture begins to reduce.",
+            "Crack each egg directly on to the tomato mixture and space them evenly.",
+            "Cover the pan until the eggs are cooked. This will take around 10 minutes.",
+            "Finally, garnish with chopped parsley and serve with bread."
+        ],
+        "createdAt": "2026-12-31T04:05:14.000Z",
+        "updatedAt": "2026-12-31T04:05:14.000Z"
+    },
+    {
+        "id": "006",
+        "title": "Seared Prawn Pasta with Chilli, Feta & Spinach",
+        "description": "Light, fresh and full of amazing textures! It consists of juicy king prawns, spicy chillis and zingy lemon juice. It’s combined with feta cheese, spinach and parsley which help to bring all of the flavours together.",
+        "typeId": "3",
+        "imageUri": "https://i2.wp.com/www.mybigfathalalblog.com/wp-content/uploads/2018/10/PRAWN-PASTA-6.jpg?zoom=2&resize=725%2C725",
+        "ingredients": [
+            "250g linguine",
+            "2 tablespoons olive oil",
+            "180g raw king prawns",
+            "2 cloves garlic, chopped",
+            "1/2 teaspoon chilli flakes",
+            "Pinch of salt",
+            "70g fresh spinach",
+            "2 tablespoons fresh lemon juice",
+            "200g feta cheese",
+            "4 sprigs of finely chopped flat-leaf parsley",
+            "1 red chilli, sliced (optional)"
+        ],
+        "steps": [
+            "Begin by boiling the linguine in a large saucepan of salted water. Follow packet instructions and set aside once done.",
+            "Next, add oil to a large saucepan and add the prawns, garlic, salt and chilli flakes. Cook on medium heat until the prawns become pink. Stir until fully cooked.",
+            "Add in spinach and mix until it starts to wilt.",
+            "Add in the cooked pasta and lemon juice, and combine all ingredients together.",
+            "Serve the pasta on a dish and sprinkle with feta, parsley and added red chillis for an extra kick!"
+        ],
+        "createdAt": "2026-12-31T04:05:14.000Z",
+        "updatedAt": "2026-12-31T04:05:14.000Z"
+    },
+    {
+        "id": "007",
+        "title": "Hot Chocolate",
+        "description": "An epic, indulgent hot chocolate recipe with you guys! It’s super chocolatey and creamy, but definitely not sickening. It’s perfect!",
+        "typeId": "5",
+        "imageUri": "https://i1.wp.com/www.mybigfathalalblog.com/wp-content/uploads/2017/12/IMG_0384.jpeg?zoom=2&resize=725%2C716",
+        "ingredients": [
+            "70g chocolate of your preference, chopped or grated (I used Dr Oetker milk cooking chocolate)",
+            "450ml milk",
+            "1 tbsp vanilla extract",
+            "1 heaped tbsp cocoa powder",
+            "70ml single cream",
+            "Pinch of salt",
+            "1/4 tsp ground cinnamon (optional)",
+            "Marshmallow (optional)"
+        ],
+        "steps": [
+            "Begin by heating 200ml of the milk over a medium heat.",
+            "Stir in the chopped chocolate and cocoa powder until the chocolate has melted and everything is combined.",
+            "Pour in the remaining milk, cream and vanilla extract and whisk.",
+            "Continue to heat and add in the salt and cinnamon. Whisk vigorously for a frothy finish and be careful that you do not let the hot chocolate boil.",
+            "Pour into a mug and top with whipped cream/marshmallows/ grated chocolate."
+        ],
+        "createdAt": "2026-12-31T04:05:14.000Z",
+        "updatedAt": "2026-12-31T04:05:14.000Z"
+    },
+    {
+        "id": "008",
+        "title": "Chicken Tikka Loaded Fries",
+        "description": "Crispy golden fries coated in a flavourful chicken tikka masala sauce, topped with yoghurt, chillies, coriander and spring onions.",
+        "typeId": "6",
+        "imageUri": "https://i2.wp.com/www.mybigfathalalblog.com/wp-content/uploads/2019/02/MASALA-FRIES-06654.jpg?zoom=2&resize=725%2C725",
+        "ingredients": [
+            "800g skin-on fries",
+            "225g chicken breast, diced",
+            "1 tbsp tikka masala paste",
+            "4 tbsp olive oil",
+            "1 tsp butter",
+            "1 tbsp ginger and garlic paste",
+            "1/2 large onion, diced",
+            "1 tsp chilli powder",
+            "1 tsp turmeric",
+            "1 tsp cumin powder",
+            "1 tsp coriander powder",
+            "1/2 tsp salt",
+            "1 tsp lemon juice",
+            "125g chopped tomatoes",
+            "Natural yoghurt (for garnish)",
+            "Chopped chillies (for garnish)",
+            "Chopped coriander (for garnish)",
+            "Chopped spring onions (for garnish)"
+        ],
+        "steps": [
+            "Prepare the chicken tikka by adding 1 tablespoon of tikka masala paste to the diced chicken. Mix until all pieces are coated and leave to marinate while preparing the masala.",
+            "Heat the olive oil and butter in a pan over medium heat. Once the butter has melted, add the diced onions and ginger and garlic paste. Stir until the onions start to brown.",
+            "Add the chilli powder, turmeric, cumin powder, coriander powder, salt and lemon juice. Mix well and cook the spices for a couple of minutes.",
+            "Add the chopped tomatoes and cook over low heat until the liquid has slightly reduced.",
+            "While the masala is cooking, bake or fry the fries until golden and crispy.",
+            "Optionally, thread the marinated chicken onto skewers and grill for around 10 minutes, turning halfway through, until cooked through and slightly charred.",
+            "Add the crispy fries to the masala and mix well until all the fries are evenly coated.",
+            "Transfer to a serving plate and top with dollops of natural yoghurt, chopped coriander, sliced chillies and spring onions."
+        ],
+        "createdAt": "2026-12-31T04:05:14.000Z",
+        "updatedAt": "2026-12-31T04:05:14.000Z"
+    },
+    {
+        "id": "009",
+        "title": "Mongolian Beef",
+        "description": "Traditionally, this dish is more sweet than spicy but I switched things around and increased the spice level. I personally prefer more heat but you could easily reduce this by leaving out the chillies!",
+        "typeId": "3",
+        "imageUri": "https://i0.wp.com/www.mybigfathalalblog.com/wp-content/uploads/2020/10/Snapseed-3.jpg?zoom=2&resize=640%2C640",
+        "ingredients": [
+            "1 lb halal beef steak, cut into thin strips",
+            "2 tsp sesame oil",
+            "2 tsp soy sauce",
+            "1 tsp garlic powder",
+            "1 tsp white pepper",
+            "1/2 cup corn flour",
+            "2 tbsp corn flour (for coating)",
+            "1/2 cup vegetable oil (for frying)",
+            "2 tbsp vegetable oil (for sauce)",
+            "1 tbsp ginger and garlic paste",
+            "7 dried red chillies",
+            "1/2 cup soy sauce",
+            "4 tbsp brown sugar",
+            "Spring onions (for garnish)",
+            "Roasted sesame seeds (for garnish)"
+        ],
+        "steps": [
+            "Combine the sliced beef with sesame oil, soy sauce, garlic powder, white pepper and 2 tablespoons of corn flour. Allow to marinate in the fridge for at least an hour.",
+            "Remove the beef from the fridge and coat the marinated slices with the remaining 1/2 cup of corn flour. Dust off any excess flour.",
+            "Heat the vegetable oil in a pan over high heat. Fry the beef slices for around 30 seconds to 1 minute on each side until crispy. Remove from the pan and set aside.",
+            "To prepare the sauce, heat 2 tablespoons of vegetable oil in a pan over medium-high heat. Add the ginger and garlic paste and dried red chillies. Stir for a few minutes until the chillies sizzle. Add the soy sauce and brown sugar, then boil over high heat for 3–4 minutes.",
+            "Reduce the heat and add the fried beef slices to the sauce. Toss until well coated and simmer for a few minutes.",
+            "Garnish with spring onions and roasted sesame seeds. Serve and enjoy!"
+        ],
+        "createdAt": "2026-12-31T04:05:14.000Z",
+        "updatedAt": "2026-12-31T04:05:14.000Z"
+    },
+    {
+        "id": "010",
+        "title": "Healthy Oats",
+        "description": "Feel free to play around with it and top it with anything you like!",
+        "typeId": "6",
+        "imageUri": "https://i1.wp.com/www.mybigfathalalblog.com/wp-content/uploads/2017/06/oats1.jpg",
+        "ingredients": [
+            "1 cup rolled oats",
+            "1 cup milk",
+            "1 cup water",
+            "2 tbsp maple syrup or honey",
+            "1 tsp cinnamon (optional)",
+            "Toppings of your choice (e.g. fresh fruit, dried fruit and nuts)"
+        ],
+        "steps": [
+            "Combine the rolled oats, water and milk in a pot over medium-low heat.",
+            "Bring to a simmer and stir frequently until the oats soften and the liquid thickens.",
+            "Add the maple syrup or honey and cinnamon, then stir well.",
+            "Transfer to a bowl and add your preferred toppings, such as fresh fruit, dried fruit or nuts."
+        ],
+        "createdAt": "2026-12-31T04:05:14.000Z",
+        "updatedAt": "2026-12-31T04:05:14.000Z"
+    },
+    {
+        "id": "011",
+        "title": "Lotus & Nut Cream Pudding",
+        "description": "It’s a sweet creamy pudding that’s layered with a roasted nut mix made of pistachios, almonds, cinnamon, lotus biscuits and crispy bread! It’s not too sweet and it’s light, airy and seriously good! Try it and see for yourself",
+        "typeId": "4",
+        "imageUri": "https://i2.wp.com/www.mybigfathalalblog.com/wp-content/uploads/2017/08/FullSizeRender.jpg-72.jpeg?zoom=2&resize=725%2C700",
+        "ingredients": [
+            "25g butter",
+            "A handful of crushed almonds",
+            "A handful of crushed pistachios",
+            "20 crushed Lotus biscuits",
+            "5 slices of bread, crust removed and torn into small pieces",
+            "1 tsp cinnamon (optional)",
+            "2 sachets Dream Topping powder",
+            "200ml milk",
+            "1 1/2 tins Nestlé extra thick cream",
+            "3 tbsp sweetened condensed milk",
+            "1 tsp vanilla essence"
+        ],
+        "steps": [
+            "Melt the butter in a pan over medium heat. Add the crushed pistachios and almonds.",
+            "Add the bread pieces and half of the crushed biscuits. Mix thoroughly for about 5 minutes until the bread turns golden brown and crispy. Be careful not to burn the nuts.",
+            "In a separate bowl, combine the Dream Topping powder and milk using an electric mixer.",
+            "Beat in the condensed milk and extra thick cream until well combined. Divide the cream mixture into two equal portions.",
+            "Add the remaining biscuit crumbs and vanilla essence to one portion of the cream and mix until fully combined. Leave the other portion plain.",
+            "Prepare a serving dish or a loose-bottom baking tin for layering.",
+            "Arrange the layers in this order: nut mixture, plain cream, nut mixture, biscuit cream and finally the remaining nut mixture.",
+            "Refrigerate for at least 3 hours or preferably overnight. Serve cold."
+        ],
+        "createdAt": "2026-12-31T04:05:14.000Z",
+        "updatedAt": "2026-12-31T04:05:14.000Z"
+    },
+    {
+        "id": "012",
+        "title": "Moroccan Avocado, Almond and Date Smoothie",
+        "description": "Quick and easy to make and are both filling and nutritious.",
+        "typeId": "5",
+        "imageUri": "https://i1.wp.com/www.mybigfathalalblog.com/wp-content/uploads/2017/06/IMG_1280.jpg",
+        "ingredients": [
+            "1 large ripe avocado",
+            "2 cups almond milk or regular milk",
+            "6–8 dates, pitted",
+            "2 tbsp ground almond powder"
+        ],
+        "steps": [
+            "Peel the avocado and place it in a blender.",
+            "Add the pitted dates and half of the milk to the blender.",
+            "Blend until the mixture is creamy and smooth.",
+            "Gradually add the remaining milk until the shake reaches your preferred consistency.",
+            "Add the ground almond powder and blend again until well combined."
+        ],
+        "createdAt": "2026-12-31T04:05:14.000Z",
+        "updatedAt": "2026-12-31T04:05:14.000Z"
+    },
+    {
+        "id": "013",
+        "title": "Sweet and Sour Spare Ribs",
+        "description": "",
+        "typeId": "3",
+        "imageUri": "https://hmc-offload-media.lon1.digitaloceanspaces.com/wp-content/uploads/2017/09/08170208/shutterstock_235073938-380x230.jpg",
+        "ingredients": [
+            "1kg spare ribs",
+            "1 tsp salt",
+            "1 tsp chilli garlic paste",
+            "1/4 cup vinegar",
+            "2 cups water",
+            "1/4 cup tomato ketchup",
+            "1/2 cup chilli sauce",
+            "1/4 cup lemon juice",
+            "4 tbsp Worcestershire sauce",
+            "4 tbsp brown sugar",
+            "2 tbsp oil",
+            "Salt to taste"
+        ],
+        "steps": [
+            "Mix the ingredients for the marinade and set aside.",
+            "Combine the salt, chilli garlic paste and vinegar, then marinate the spare ribs in the mixture.",
+            "Add water and cook the ribs until tender.",
+            "Add the prepared marinade and mix thoroughly.",
+            "Fry the spare ribs in a pan, grill them in an oven or cook them on a barbecue.",
+            "Before serving, baste the ribs with the remaining sauce."
+        ],
+        "createdAt": "2026-12-31T04:05:14.000Z",
+        "updatedAt": "2026-12-31T04:05:14.000Z"
+    },
+    {
+        "id": "014",
+        "title": "Honey Roasted Chicken Sliders",
+        "description": "These easy rolls come together quickly with Honey Roasted Chicken Leg topped with veggies, delicious toasted buns, and lots of gooey cheese",
+        "typeId": "2",
+        "imageUri": "https://minio.havehalalwilltravel.com/hhwt-upload/original_images/16012023095833_1650596319545_image6.jpg",
+        "ingredients": [
+            "1 pack Honey Roasted Chicken Leg",
+            "6 slider buns or 4 burger buns, sliced in half horizontally and buttered",
+            "1 1/2 cups shredded mozzarella cheese"
+        ],
+        "steps": [
+            "Prepare the chicken according to the instructions on the packet.",
+            "Slice the Sadia Honey Roasted Chicken Leg portions according to the number of buns.",
+            "Place the chicken onto the buttered buns, top with 1 tablespoon of shredded mozzarella cheese and cover with the top half of each bun.",
+            "Place the assembled buns in a preheated oven at 180°C and bake for 5 minutes until the cheese has melted.",
+            "Remove from the oven and serve immediately."
+        ],
+        "createdAt": "2026-12-31T04:05:14.000Z",
+        "updatedAt": "2026-12-31T04:05:14.000Z"
+    },
+    {
+        "id": "015",
+        "title": "Laksa",
+        "description": "Quintessentially Raya dish that’s not given its due credit! It’s creamy, appetising and flavourful, which is perfect for our upcoming larger-than-life Raya celebrations",
+        "typeId": "2",
+        "imageUri": "https://minio.havehalalwilltravel.com/hhwt-upload/original_images/16012023095837_1650596338750_image7.jpg",
+        "ingredients": [
+            "1 packet GOLDEN CHEF Singapore Laksa Paste (220g)",
+            "400g rice vermicelli noodles",
+            "80g fish cake, sliced",
+            "50g bean sprouts",
+            "40g fried beancurd puffs, halved",
+            "2 hard-boiled eggs, halved",
+            "6 medium prawns",
+            "14g laksa leaves",
+            "500ml water",
+            "A pinch of salt"
+        ],
+        "steps": [
+            "Blanch the vermicelli noodles, fish cakes, bean sprouts and prawns separately in a pot of boiling water. Drain and set aside.",
+            "In another pot, combine the laksa paste and water. Bring to a boil.",
+            "Add the fish cakes, bean sprouts, prawns and fried beancurd puffs to the laksa gravy.",
+            "Let the mixture simmer for about 10 minutes, then add a pinch of salt.",
+            "To serve, place the cooked vermicelli noodles in a bowl and pour the laksa gravy over them.",
+            "Garnish with laksa leaves and serve with the halved hard-boiled eggs."
+        ],
+        "createdAt": "2026-12-31T04:05:14.000Z",
+        "updatedAt": "2026-12-31T04:05:14.000Z"
+    },
+    {
+        "id": "016",
+        "title": "Nasi Lemak",
+        "description": "With Asyura’s Nasi Lemak Sambal for your dish, you’ll be skipping many steps with this quick and easy way to make Nasi Lemak!",
+        "typeId": "1",
+        "imageUri": "https://minio.havehalalwilltravel.com/hhwt-upload/original_images/16012023095839_1650596352557_image1.jpg",
+        "ingredients": [
+            "2 cups coconut milk",
+            "2 cups water",
+            "1/4 tsp ground ginger",
+            "1 piece fresh ginger (1/2 inch), peeled and thinly sliced",
+            "Salt to taste",
+            "1 whole bay leaf",
+            "2 cups long-grain rice, rinsed and drained",
+            "4 eggs",
+            "Asyura Nasi Lemak Sambal",
+            "1 cucumber",
+            "1 cup raw peanuts",
+            "Anchovies"
+        ],
+        "steps": [
+            "Add the coconut milk, water, ground ginger, sliced fresh ginger, salt, bay leaf and rice into a rice cooker. Cook until the rice is fully cooked.",
+            "In a separate pan, fry the peanuts and anchovies until golden brown. Drain excess oil and set aside.",
+            "Boil the eggs for 10 to 12 minutes, then peel and set aside.",
+            "Slice the cucumber.",
+            "Serve the coconut rice with boiled eggs, cucumber, peanuts, anchovies and a scoop of Asyura Nasi Lemak Sambal."
+        ],
+        "createdAt": "2026-12-31T04:05:14.000Z",
+        "updatedAt": "2026-12-31T04:05:14.000Z"
+    },
+    {
+        "id": "017",
+        "title": "Durian Crepe",
+        "description": "Durian lovers, have you gotten your fill of the king of fruit this durian season?",
+        "typeId": "4",
+        "imageUri": "https://cdn.rasa.my/rasa/20228358_1389734191111745_6102056421192984369_n.jpg",
+        "ingredients": [
+            "8 tbsp all-purpose flour",
+            "4 tbsp tapioca flour",
+            "2 tbsp cornstarch",
+            "2 tbsp custard powder (for crepe)",
+            "2 tbsp castor sugar (for crepe)",
+            "2 eggs",
+            "80ml whole milk (for crepe)",
+            "300ml cold water",
+            "2 tsp cooking oil",
+            "2 tsp vanilla essence",
+            "1 pinch saffron, activated with a little hot water",
+            "Oil for frying",
+            "100ml whole milk (for filling)",
+            "3 tbsp custard powder (for filling)",
+            "1 tbsp castor sugar (for filling)",
+            "100g durian pulp",
+            "100ml non-dairy whipping cream",
+            "Icing sugar for dusting"
+        ],
+        "steps": [
+            "Sift the all-purpose flour, tapioca flour, cornstarch and custard powder into a mixing bowl.",
+            "Add the sugar, eggs, milk, water, cooking oil, vanilla essence and saffron mixture. Whisk until smooth, then strain to remove any lumps. Let the batter rest for 30 minutes.",
+            "In a saucepan, combine the milk, custard powder and sugar for the filling. Heat until it reaches a gentle simmer, stirring continuously.",
+            "Stir in the durian pulp and chill the custard for 30 minutes.",
+            "Whisk the non-dairy whipping cream until stiff peaks form. Transfer it into a piping bag and chill for 30 minutes.",
+            "Lightly brush a non-stick pan with oil and heat over low to medium heat. Pour in a ladle of crepe batter and spread it into an even layer.",
+            "Cook on one side until the crepe is set and the surface has dried. Remove from the pan and repeat with the remaining batter.",
+            "To assemble, place a crepe on a flat surface. Pipe a layer of whipped cream, add a layer of durian custard, then pipe another layer of whipped cream.",
+            "Fold the crepe into a square pillow shape. Repeat with the remaining crepes and filling.",
+            "Chill until ready to serve and lightly dust with icing sugar."
+        ],
+        "createdAt": "2026-12-31T04:05:14.000Z",
+        "updatedAt": "2026-12-31T04:05:14.000Z"
+    },
+    {
+        "id": "018",
+        "title": "Prawn Wadeh",
+        "description": "It was so simple and I can keep the batter for 3 days (in the fridge).",
+        "typeId": "6",
+        "imageUri": "https://minio.havehalalwilltravel.com/hhwt-upload/original_images/16012023055421_1624603945153_prawn_wadeh_recipe_5.jpeg",
+        "ingredients": [
+            "300g kacang toseh",
+            "1 cube Knorr ikan bilis",
+            "350ml water",
+            "1-inch ginger",
+            "2 onions",
+            "4 green chili peppers",
+            "Curry leaves",
+            "340g wheat flour",
+            "1/2 teaspoon Potas",
+            "1 teaspoon dried yeast",
+            "Salt",
+            "Shrimp"
+        ],
+        "steps": [
+            "Soak the kacang toseh for 2 hours.",
+            "Blend Batch A ingredients together.",
+            "Chop Batch B ingredients together.",
+            "Mix Batch A and Batch B, then add Batch C. Stir well until combined.",
+            "Keep the mixture in the fridge for 3 hours.",
+            "Fry the mixture in small batches to make wadeh.",
+            "Add shrimp while frying."
+        ],
+        "createdAt": "2026-12-31T04:05:14.000Z",
+        "updatedAt": "2026-12-31T04:05:14.000Z"
+    },
+    {
+        "id": "019",
+        "title": "Seafood Paella Recipe",
+        "description": "Most traditional paellas are made with alcohol like white wine, but you can simply omit it from the recipe to make a halal version. Let's get started!",
+        "typeId": "2",
+        "imageUri": "https://minio.havehalalwilltravel.com/hhwt-upload/original_images/16012023055458_1624898685465_martin-becker-Of6BddUs1C8-unsplash.jpg",
+        "ingredients": [
+            "3 cloves garlic",
+            "1/2 onion",
+            "1/2 red bell pepper",
+            "1 tube of squid, cleaned and cut into small squares",
+            "1/3 cup extra virgin olive oil",
+            "1/2 cup tomato puree",
+            "1/2 tsp smoked paprika",
+            "Sea salt",
+            "Black pepper",
+            "2 1/2 cups fish broth",
+            "1 sachet Spanish saffron powder",
+            "1 cup round rice",
+            "12 raw jumbo shrimp, peeled and deveined",
+            "8 fresh mussels, debearded and cleaned",
+            "Fresh parsley",
+            "Lemon"
+        ],
+        "steps": [
+            "Heat a large frying pan over medium-high heat and add 1/3 cup of olive oil.",
+            "Season the squid with salt and cook for about 2 minutes. Remove the squid from the pan and set aside.",
+            "Using the same pan, add the onion and garlic, followed by the red bell pepper. Cook for about 3 minutes.",
+            "Add the tomato puree, smoked paprika, a pinch of sea salt and black pepper. Cook for another 2 minutes.",
+            "Return the squid to the pan. Add 1/2 cup of fish broth and saffron, then mix everything together.",
+            "Bring the broth to a boil. Add the round rice and gently distribute it throughout the pan using a wooden spoon. Do not stir the rice afterwards.",
+            "After 5 minutes, add the shrimp and mussels. Cook for another 5 minutes, then reduce the heat to low-medium.",
+            "After 10 minutes of simmering, when very little broth remains, increase the heat to medium-high for 1 minute.",
+            "Turn off the heat, cover the pan and let the paella rest for 5 to 7 minutes.",
+            "Garnish with freshly chopped parsley and lemon wedges, if desired.",
+            "Serve and enjoy!"
+        ],
+        "createdAt": "2026-12-31T04:05:14.000Z",
+        "updatedAt": "2026-12-31T04:05:14.000Z"
+    },
+    {
+        "id": "020",
+        "title": "Pomegranate mojito mocktail",
+        "description": "This spin on the mint-and-lime classic contains delicious pomegranate seeds and juice",
+        "typeId": "5",
+        "imageUri": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSLLArxVkEUONPJS42tRwtCx0x1_zYZCO-1FWQ7EjHAHXFCNcw3XrVNTM&s=10",
+        "ingredients": [
+            "3 tbsp pomegranate seeds",
+            "1 big bunch of mint",
+            "2 limes, quartered, plus extra slices for garnish",
+            "1l pomegranate juice",
+            "500ml lemonade"
+        ],
+        "steps": [
+            "A day ahead, divide the pomegranate seeds between the holes in an ice cube tray. Fill with water and freeze.",
+            "Reserve half of the mint for serving.",
+            "Tear the remaining mint into a large jug together with the lime quarters.",
+            "Use a rolling pin to gently crush the mint and lime to release their flavours.",
+            "Add the pomegranate juice and lemonade, then mix well.",
+            "Place the pomegranate ice cubes into serving glasses.",
+            "Strain the pomegranate mixture into each glass through a small sieve.",
+            "Garnish with lime slices and the reserved mint.",
+            "Serve immediately."
+        ],
+        "createdAt": "2026-12-31T04:05:14.000Z",
+        "updatedAt": "2026-12-31T04:05:14.000Z"
+    },
+    {
+        "id": "021",
+        "title": "Chai Latte",
+        "description": "Use storecupboard spices like cinnamon and cardamom to recreate this Indian-inspired tea.",
+        "typeId": "5",
+        "imageUri": "https://images.production.immediate.co.uk/volatile/sites/30/2020/08/chai-latte-4e5fe2f.jpg?quality=90&webp=true&resize=440,400",
+        "ingredients": [
+            "2 cinnamon sticks",
+            "8 cardamom pods",
+            "4 cloves",
+            "6 peppercorns",
+            "1 star anise",
+            "2cm piece ginger, sliced",
+            "3 black tea bags",
+            "500ml whole milk (or coconut milk)",
+            "1-2 tbsp brown sugar",
+            "A pinch of cinnamon for serving",
+            "500ml freshly boiled water"
+        ],
+        "steps": [
+            "Toast the cinnamon sticks, cardamom pods, cloves, peppercorns and star anise in a dry frying pan until fragrant.",
+            "Transfer the toasted spices, sliced ginger and tea bags into a teapot or cafetière.",
+            "Add 500ml freshly boiled water and leave to infuse for 10 minutes.",
+            "Heat the milk with the brown sugar, stirring until the sugar has dissolved.",
+            "Once the milk is lightly steaming, froth it using a milk frother or whisk to create foam.",
+            "Strain the tea evenly into 4 mugs or heatproof glasses.",
+            "Pour the warm milk into each mug, keeping the foam back, and stir to combine.",
+            "Top each latte with milk foam and dust with a pinch of cinnamon."
+        ],
+        "createdAt": "2026-12-31T04:05:14.000Z",
+        "updatedAt": "2026-12-31T04:05:14.000Z"
+    },
+    {
+        "id": "022",
+        "title": "Rose falooda",
+        "description": "Try this drink-dessert fusion, topped with ice cream and made with falooda, a bright pink rose syrup. You could also use any rose syrup plus pink food colouring",
+        "typeId": "5",
+        "imageUri": "https://images.production.immediate.co.uk/volatile/sites/30/2024/02/Rose-falooda-b92944d.jpg?quality=90&webp=true&resize=700,636",
+        "ingredients": [
+            "10g chia seeds or basil seeds",
+            "20g falooda sev or corn vermicelli",
+            "5g rose syrup",
+            "800ml whole milk or plant-based milk",
+            "3 scoops vanilla ice cream (optional)",
+            "200ml water (for rose jelly)",
+            "20g rose syrup (for rose jelly)",
+            "30g caster sugar or granulated sugar",
+            "1 tsp agar agar flakes",
+            "50ml water (for soaking chia or basil seeds)"
+        ],
+        "steps": [
+            "To make the rose jelly, warm 200ml water, 20g rose syrup and sugar in a pan over medium heat until the sugar dissolves and the mixture starts steaming.",
+            "Whisk in the agar agar flakes until dissolved.",
+            "Remove from the heat and allow the mixture to cool completely.",
+            "Pour into a non-stick container and refrigerate for at least 1 hour or until set.",
+            "Cut the set rose jelly into small cubes.",
+            "Place the chia seeds or basil seeds in a small bowl and cover with 50ml water. Leave to soak for about 30 minutes until swollen.",
+            "Break the falooda sev into 1.5cm pieces.",
+            "Cook the falooda sev in boiling water for 5 minutes until soft. Drain, rinse under cold water and set aside.",
+            "Combine 5g rose syrup with the milk in a jug and refrigerate until needed.",
+            "Divide the rose jelly cubes, soaked chia or basil seeds and falooda sev between tall glasses.",
+            "Add a scoop of vanilla ice cream to each glass, if desired.",
+            "Pour the chilled rose milk over the ingredients.",
+            "Serve with long spoons and straws."
+        ],
+        "createdAt": "2026-12-31T04:05:14.000Z",
+        "updatedAt": "2026-12-31T04:05:14.000Z"
+    },
+    {
+        "id": "023",
+        "title": "One-Pot Curry Chicken",
+        "description": "Curry Chicken is a great substitute for your guests who can’t consume red meat. This recipe is super easy to follow and you can serve it with rice or naan bread… or both!",
+        "typeId": "3",
+        "imageUri": "https://minio.havehalalwilltravel.com/hhwt-upload/original_images/16012023095818_1650517797030_image2.jpg",
+        "ingredients": [
+            "1 tablespoon vegetable cooking oil",
+            "1 onion, sliced",
+            "1 tomato, diced",
+            "1 tablespoon ginger and garlic, minced",
+            "500g skinless chicken parts",
+            "300ml coconut cream",
+            "200ml chicken broth",
+            "3 tablespoons garam masala",
+            "1/4 teaspoon black pepper",
+            "Salt to taste",
+            "Cilantro (coriander leaves)"
+        ],
+        "steps": [
+            "Add the oil to a cooking pot and heat it over medium heat.",
+            "Add the sliced onion and diced tomato. Stir-fry until fragrant.",
+            "Reduce the heat and add the ginger and garlic. Stir gently to cook the ingredients.",
+            "Add the chicken pieces and stir-fry for another 2–3 minutes.",
+            "Pour in the coconut cream.",
+            "Add the garam masala and black pepper, then mix everything well.",
+            "Cook uncovered over low heat for about 15 minutes, or until the curry has reduced and thickened.",
+            "Remove from the heat and sprinkle with cilantro before serving."
+        ],
+        "createdAt": "2026-12-31T04:05:14.000Z",
+        "updatedAt": "2026-12-31T04:05:14.000Z"
+    },
+    {
+        "id": "024",
+        "title": "Beef Noodles",
+        "description": "This flavourful and hearty dish consists of tender beef simmered in a rich broth, served over chewy noodles and topped with aromatic herbs and spices.",
+        "typeId": "2",
+        "imageUri": "https://minio.havehalalwilltravel.com/hhwt-upload/images/20250701145002-20250701145002-Beef_Noodles.min-1600x800.format-webp.webp",
+        "ingredients": [
+            "Flat noodles, enough for 2–3 servings",
+            "2 heads baby bok choy, leaves separated and washed",
+            "4 star anise pods",
+            "1 cinnamon stick",
+            "2 bay leaves",
+            "1 tsp black peppercorns",
+            "1 tsp white peppercorns",
+            "3 pounds beef soup bones",
+            "1 head garlic, cloves smashed",
+            "1 tsp fine salt",
+            "300g beef shank meat or chuck, cut into cubes",
+            "10 slices ginger",
+            "8 medium green onions, cut into thirds",
+            "1 tbsp sugar",
+            "1/2 carrot, diced",
+            "2 onions",
+            "1 tbsp cooking oil",
+            "2 tbsp spicy bean paste",
+            "1.5 tbsp light soy sauce",
+            "1 tbsp dark soy sauce",
+            "Chopped chilli (optional)",
+            "Spring onions (optional)"
+        ],
+        "steps": [
+            "Bring a pot of water to a boil and add some ginger slices. Add the oxtail and boil for about 5 minutes. Discard the ginger and water.",
+            "Place the star anise, cinnamon stick, bay leaves, black peppercorns and white peppercorns into a spice filter bag and seal it.",
+            "Add the oxtail, garlic and spice sachet to a pot. Add water and bring to a boil.",
+            "Cook in Soup mode for 2 hours, then switch to Slow Cook mode.",
+            "Heat 1 tablespoon of cooking oil in a pan. Fry the onions, green onions and carrot until the onions are browned.",
+            "Add the beef chuck and brown for about 3 minutes.",
+            "Add the spicy bean paste, light soy sauce, dark soy sauce and sugar. Stir-fry until the meat is coated with the sauces, while keeping the beef slightly pink inside.",
+            "Add the browned beef and aromatics to the broth pot while it is in Warm mode.",
+            "Prepare the flat noodles according to the package instructions.",
+            "Boil the baby bok choy in a pot of hot water.",
+            "Assemble the noodle soup by placing the beef chuck, bok choy, carrot, garlic and noodles into serving bowls.",
+            "Ladle the broth over the ingredients.",
+            "Garnish with spring onions and chopped chilli, if desired."
+        ],
+        "createdAt": "2026-12-31T04:05:14.000Z",
+        "updatedAt": "2026-12-31T04:05:14.000Z"
+    },
+    {
+        "id": "025",
+        "title": "Salmon and Lemon Butter",
+        "description": "Rich in omega-3 fatty acids, which are essential for maintaining good health and vitality during the fasting period.",
+        "typeId": "3",
+        "imageUri": "https://minio.havehalalwilltravel.com/hhwt-upload/images/20250701145003-20250701145003-Salmon___Lemon_Butter.min-1536x800.format-webp.webp",
+        "ingredients": [
+            "400g salmon",
+            "Juice of 1 lemon",
+            "20g butter",
+            "1 tbsp lemon juice",
+            "1 tbsp fresh parsley, chopped",
+            "1 tbsp grated lemon zest",
+            "Sea salt to taste",
+            "Black pepper to taste"
+        ],
+        "steps": [
+            "Season both sides of the salmon with sea salt and black pepper.",
+            "Add 1 tsp of grated lemon zest and squeeze the juice of 1 lemon over the salmon. Adjust to taste.",
+            "Preheat the grill to 280°C for 5 minutes.",
+            "Melt the butter in a frying pan. Keep swirling and stirring to prevent splattering until the butter turns light brown and the milk solids become brown. This should take about 3–7 minutes, depending on the heat.",
+            "Place the seasoned salmon in the frying pan and cook the first side for about 7 minutes until golden brown.",
+            "Flip the salmon and cook for another 3 minutes over medium heat, or until flaky and fully cooked.",
+            "During the last 2 minutes of cooking, add 1 tsp of lemon zest and the lemon juice to the pan.",
+            "Transfer the salmon to a plate.",
+            "Sprinkle with freshly chopped parsley and additional black pepper to taste."
+        ],
+        "createdAt": "2026-12-31T04:05:14.000Z",
+        "updatedAt": "2026-12-31T04:05:14.000Z"
+    }
+]
