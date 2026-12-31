@@ -6,7 +6,6 @@ import {
   View,
   FlatList,
 } from "react-native";
-import { useState } from "react";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { StatusBar } from "expo-status-bar";
 import { useNavigation } from "@react-navigation/native";
@@ -14,14 +13,12 @@ import type { NativeStackNavigationProp } from "@react-navigation/native-stack";
 import { Search, Plus } from "lucide-react-native";
 import { useRecipeStore } from "../../../common/stores/useRecipeStore";
 import type { RootStackParamList } from "../../../common/navigation/AppNavigator";
+import { useRecipeFilters } from "../src/hooks/useRecipeFilters";
 import recipeTypes from "../../../common/constants/recipetypes.json";
 import RecipeCard from "../src/components/RecipeCard";
 import SavedRecipeItem from "../src/components/SavedRecipeItem";
 
 export default function HomeScreen() {
-  const [selectedTypeId, setSelectedTypeId] = useState<string>("0");
-  const [searchQuery, setSearchQuery] = useState<string>("");
-
   const recipes = useRecipeStore((state) => state.recipes);
   const loading = useRecipeStore((state) => state.loading);
   const savedRecipeIds = useRecipeStore((state) => state.savedRecipeIds);
@@ -29,16 +26,13 @@ export default function HomeScreen() {
   const navigation =
     useNavigation<NativeStackNavigationProp<RootStackParamList>>();
 
-  const filteredRecipes = recipes.filter((recipe) => {
-    const matchesType =
-      selectedTypeId === "0" || recipe.typeId === selectedTypeId;
-
-    const matchesSearch = recipe.title
-      .toLowerCase()
-      .includes(searchQuery.toLowerCase());
-
-    return matchesType && matchesSearch;
-  });
+  const {
+    selectedTypeId,
+    setSelectedTypeId,
+    searchQuery,
+    setSearchQuery,
+    filteredRecipes,
+  } = useRecipeFilters(recipes);
 
   const savedRecipes = recipes.filter((recipe) =>
     savedRecipeIds.includes(recipe.id),

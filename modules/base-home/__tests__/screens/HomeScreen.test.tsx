@@ -1,9 +1,10 @@
 /// <reference types="jest" />
 
-import { fireEvent, render, screen } from "@testing-library/react-native";
+import { act, fireEvent, render, screen } from "@testing-library/react-native";
 import { useRecipeStore } from "../../../../common/stores/useRecipeStore";
 import type { Recipe } from "../../../../common/types/recipe";
 import HomeScreen from "../../screens/HomeScreen";
+import * as recipeFilters from "../../src/hooks/useRecipeFilters";
 
 const mockNavigate = jest.fn();
 
@@ -65,6 +66,10 @@ beforeEach(() => {
   useRecipeStore.setState({ recipes, loading: false, savedRecipeIds: [] });
 });
 
+afterEach(() => {
+  jest.restoreAllMocks();
+});
+
 describe("HomeScreen", () => {
   it("shows loading instead of the recipe list", async () => {
     useRecipeStore.setState({ loading: true });
@@ -94,6 +99,49 @@ describe("HomeScreen", () => {
 
     await fireEvent.changeText(screen.getByPlaceholderText("Search recipes..."), "missing");
     expect(screen.getByText("No recipes found.")).toBeTruthy();
+  });
+
+  it("applies active filters when recipes change in the store", async () => {
+    await render(<HomeScreen />);
+    await fireEvent.changeText(screen.getByPlaceholderText("Search recipes..."), "apple");
+    await fireEvent.press(screen.getAllByText("Breakfast")[0]);
+
+    await act(() => {
+      useRecipeStore.setState({
+        recipes: [
+          recipes[1],
+          { ...recipes[0], id: "4", title: "Apple Waffles" },
+        ],
+      });
+    });
+
+    expect(screen.getByText("Apple Waffles")).toBeTruthy();
+    expect(screen.queryByText("Apple Pancakes")).toBeNull();
+    expect(screen.queryByText("Apple Salad")).toBeNull();
+  });
+
+  it("renders and forwards filter interactions using the filter hook", async () => {
+    const setSelectedTypeId = jest.fn();
+    const setSearchQuery = jest.fn();
+    const useRecipeFilters = jest.spyOn(recipeFilters, "useRecipeFilters").mockReturnValue({
+      selectedTypeId: "2",
+      setSelectedTypeId,
+      searchQuery: "sal",
+      setSearchQuery,
+      filteredRecipes: [recipes[1]],
+    });
+
+    await render(<HomeScreen />);
+
+    expect(useRecipeFilters).toHaveBeenLastCalledWith(recipes);
+    expect(screen.getByDisplayValue("sal")).toBeTruthy();
+    expect(screen.getByText("Apple Salad")).toBeTruthy();
+    expect(screen.queryByText("Apple Pancakes")).toBeNull();
+
+    await fireEvent.changeText(screen.getByPlaceholderText("Search recipes..."), "toast");
+    await fireEvent.press(screen.getByText("Breakfast"));
+    expect(setSearchQuery).toHaveBeenCalledWith("toast");
+    expect(setSelectedTypeId).toHaveBeenCalledWith("1");
   });
 
   it("shows saved recipes independently of filters and opens them", async () => {

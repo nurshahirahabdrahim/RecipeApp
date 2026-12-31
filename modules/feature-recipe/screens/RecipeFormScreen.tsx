@@ -6,31 +6,25 @@ import {
   ScrollView,
   Image,
   Alert,
+  ActivityIndicator,
 } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
-import { useState, useEffect } from "react";
+import { useState } from "react";
 import { useNavigation, useRoute } from "@react-navigation/native";
 import type { RouteProp } from "@react-navigation/native";
-import * as ImagePicker from "expo-image-picker";
 import type { RootStackParamList } from "../../../common/navigation/AppNavigator";
 import type { Recipe } from "../../../common/types/recipe";
 import { useRecipeStore } from "../../../common/stores/useRecipeStore";
 import { ImageStorageService } from "../../../common/services/ImageStorageService";
+import { useRecipeForm } from "../src/hooks/useRecipeForm";
 import recipeTypes from "../../../common/constants/recipetypes.json";
 import AppHeader from "../../../common/components/AppHeader";
 
 type RecipeFormRouteProp = RouteProp<RootStackParamList, "RecipeForm">;
 
 export default function RecipeFormScreen() {
-  const [title, setTitle] = useState("");
-  const [description, setDescription] = useState("");
-  const [selectedTypeId, setSelectedTypeId] = useState("");
-  const [imageUri, setImageUri] = useState<string | null>(null);
-  const [ingredients, setIngredients] = useState<string[]>([]);
-  const [ingredientInput, setIngredientInput] = useState("");
-  const [steps, setSteps] = useState<string[]>([]);
-  const [stepInput, setStepInput] = useState("");
   const [saving, setSaving] = useState(false);
+  const [openingGallery, setOpeningGallery] = useState(false);
 
   const navigation = useNavigation();
   const route = useRoute<RecipeFormRouteProp>();
@@ -42,81 +36,37 @@ export default function RecipeFormScreen() {
     recipeId ? state.recipes.find((item) => item.id === recipeId) : undefined,
   );
 
+  const {
+    title,
+    setTitle,
+    description,
+    setDescription,
+    selectedTypeId,
+    setSelectedTypeId,
+    imageUri,
+    ingredients,
+    ingredientInput,
+    setIngredientInput,
+    steps,
+    stepInput,
+    setStepInput,
+    pickImage,
+    addIngredient,
+    removeIngredient,
+    updateIngredient,
+    addStep,
+    removeStep,
+    updateStep,
+    validateForm,
+  } = useRecipeForm(recipe, setOpeningGallery);
+
   const isEditMode = Boolean(recipeId);
 
-  useEffect(() => {
-    if (recipe) {
-      setTitle(recipe.title);
-      setDescription(recipe.description ?? "");
-      setSelectedTypeId(recipe.typeId);
-      setImageUri(recipe.imageUri);
-      setIngredients(recipe.ingredients);
-      setSteps(recipe.steps);
-    }
-  }, [recipe]);
-
-  const pickImage = async () => {
-    const result = await ImagePicker.launchImageLibraryAsync({
-      mediaTypes: ["images"],
-      allowsEditing: true,
-      aspect: [4, 3],
-      quality: 0.8,
-    });
-
-    if (!result.canceled) {
-      setImageUri(result.assets[0].uri);
-    }
-  };
-
-  const addIngredient = () => {
-    const value = ingredientInput.trim();
-
-    if (!value) return;
-
-    setIngredients((current) => [...current, value]);
-    setIngredientInput("");
-  };
-
-  const removeIngredient = (index: number) => {
-    setIngredients((current) => current.filter((_, i) => i !== index));
-  };
-
-  const addStep = () => {
-    const value = stepInput.trim();
-
-    if (!value) return;
-
-    setSteps((current) => [...current, value]);
-    setStepInput("");
-  };
-
-  const removeStep = (index: number) => {
-    setSteps((current) => current.filter((_, i) => i !== index));
-  };
-
   const handleSaveRecipe = async () => {
-    if (!title.trim()) {
-      Alert.alert("Validation Error", "Please enter a recipe title.");
-      return;
-    }
+    const validationError = validateForm();
 
-    if (!selectedTypeId) {
-      Alert.alert("Validation Error", "Please select a recipe type.");
-      return;
-    }
-
-    if (!imageUri) {
-      Alert.alert("Validation Error", "Please select a recipe image.");
-      return;
-    }
-
-    if (ingredients.length === 0) {
-      Alert.alert("Validation Error", "Please add at least one ingredient.");
-      return;
-    }
-
-    if (steps.length === 0) {
-      Alert.alert("Validation Error", "Please add at least one cooking step.");
+    if (validationError) {
+      Alert.alert("Validation Error", validationError);
       return;
     }
 
@@ -134,7 +84,7 @@ export default function RecipeFormScreen() {
         const imageChanged = imageUri !== recipe.imageUri;
 
         const savedImageUri = imageChanged
-          ? await ImageStorageService.saveImage(imageUri)
+          ? await ImageStorageService.saveImage(imageUri!)
           : recipe.imageUri;
 
         const updatedRecipe: Recipe = {
@@ -154,7 +104,7 @@ export default function RecipeFormScreen() {
           await ImageStorageService.deleteImage(recipe.imageUri);
         }
       } else {
-        const savedImageUri = await ImageStorageService.saveImage(imageUri);
+        const savedImageUri = await ImageStorageService.saveImage(imageUri!);
 
         const newRecipe: Recipe = {
           id: Date.now().toString(),
@@ -267,6 +217,7 @@ export default function RecipeFormScreen() {
 
               <Pressable
                 onPress={pickImage}
+                disabled={openingGallery}
                 className="items-center justify-center rounded-xl bg-white p-5"
               >
                 {imageUri ? (
@@ -275,6 +226,13 @@ export default function RecipeFormScreen() {
                     className="h-48 w-full rounded-lg"
                     resizeMode="cover"
                   />
+                ) : openingGallery ? (
+                  <View className="flex-row items-center">
+                    <ActivityIndicator size="small" color="#2563EB" />
+                    <Text className="ml-2 text-blue-600">
+                      Opening gallery...
+                    </Text>
+                  </View>
                 ) : (
                   <Text className="text-gray-500">Tap to select an image</Text>
                 )}
@@ -312,13 +270,7 @@ export default function RecipeFormScreen() {
                   >
                     <TextInput
                       value={ingredient}
-                      onChangeText={(value) =>
-                        setIngredients((current) =>
-                          current.map((item, i) =>
-                            i === index ? value : item,
-                          ),
-                        )
-                      }
+                      onChangeText={(value) => updateIngredient(index, value)}
                       className="flex-1 text-base text-gray-800"
                     />
 
@@ -369,13 +321,7 @@ export default function RecipeFormScreen() {
                     <TextInput
                       multiline
                       value={step}
-                      onChangeText={(value) =>
-                        setSteps((current) =>
-                          current.map((item, i) =>
-                            i === index ? value : item,
-                          ),
-                        )
-                      }
+                      onChangeText={(value) => updateStep(index, value)}
                       className="flex-1 text-base text-gray-800"
                     />
 

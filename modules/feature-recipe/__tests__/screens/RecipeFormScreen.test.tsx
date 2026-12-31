@@ -1,12 +1,13 @@
 /// <reference types="jest" />
 
-import { fireEvent, render, screen } from "@testing-library/react-native";
+import { act, fireEvent, render, screen } from "@testing-library/react-native";
 import * as ImagePicker from "expo-image-picker";
 import { Alert } from "react-native";
 import { ImageStorageService } from "../../../../common/services/ImageStorageService";
 import { useRecipeStore } from "../../../../common/stores/useRecipeStore";
 import type { Recipe } from "../../../../common/types/recipe";
 import RecipeFormScreen from "../../screens/RecipeFormScreen";
+import * as recipeForm from "../../src/hooks/useRecipeForm";
 
 const mockGoBack = jest.fn();
 const mockAddRecipe = jest.fn<Promise<void>, [Recipe]>();
@@ -93,6 +94,98 @@ afterEach(() => {
 });
 
 describe("RecipeFormScreen", () => {
+  it("shows a disabled gallery control while the image picker is open", async () => {
+    let resolvePicker: (result: ImagePicker.ImagePickerResult) => void = () => {
+      throw new Error("Image picker was not opened");
+    };
+    mockPicker.mockReturnValueOnce(
+      new Promise<ImagePicker.ImagePickerResult>((resolve) => {
+        resolvePicker = resolve;
+      }),
+    );
+    await render(<RecipeFormScreen />);
+
+    const openingGallery = fireEvent.press(screen.getByText("Tap to select an image"));
+    const loadingText = await screen.findByText("Opening gallery...");
+    expect(loadingText.parent?.parent).toBeDisabled();
+    expect(mockPicker).toHaveBeenCalledTimes(1);
+
+    await act(() => {
+      resolvePicker({ canceled: true, assets: null });
+    });
+    await openingGallery;
+
+    expect(screen.queryByText("Opening gallery...")).toBeNull();
+    expect(screen.getByText("Tap to select an image")).toBeTruthy();
+  });
+
+  it("allows retrying after the image picker fails", async () => {
+    const error = new Error("Gallery unavailable");
+    const logError = jest.spyOn(console, "error").mockImplementation(() => {});
+    mockPicker.mockRejectedValueOnce(error);
+    await render(<RecipeFormScreen />);
+
+    await selectImage();
+
+    expect(logError).toHaveBeenCalledWith("Failed to pick image:", error);
+    expect(screen.queryByText("Opening gallery...")).toBeNull();
+    expect(screen.getByText("Tap to select an image")).toBeTruthy();
+
+    await selectImage();
+    expect(mockPicker).toHaveBeenCalledTimes(2);
+    expect(screen.container.queryAll((node) => node.type === "Image")[0].props.source).toEqual({
+      uri: "file:///picker/new.jpg",
+    });
+  });
+
+  it("renders hook values and forwards form actions to the hook", async () => {
+    mockRecipeId = "1";
+    const alert = jest.spyOn(Alert, "alert").mockImplementation(() => {});
+    const form: ReturnType<typeof recipeForm.useRecipeForm> = {
+      title: "Hook title",
+      setTitle: jest.fn(),
+      description: "Hook description",
+      setDescription: jest.fn(),
+      selectedTypeId: "1",
+      setSelectedTypeId: jest.fn(),
+      imageUri: recipe.imageUri,
+      ingredients: ["Flour"],
+      ingredientInput: "",
+      setIngredientInput: jest.fn(),
+      steps: ["Mix"],
+      stepInput: "",
+      setStepInput: jest.fn(),
+      pickImage: jest.fn<Promise<void>, []>().mockResolvedValue(undefined),
+      addIngredient: jest.fn(),
+      removeIngredient: jest.fn(),
+      updateIngredient: jest.fn(),
+      addStep: jest.fn(),
+      removeStep: jest.fn(),
+      updateStep: jest.fn(),
+      validateForm: jest.fn().mockReturnValue("Hook validation error"),
+    };
+    const useRecipeForm = jest.spyOn(recipeForm, "useRecipeForm").mockReturnValue(form);
+    await render(<RecipeFormScreen />);
+
+    expect(useRecipeForm).toHaveBeenLastCalledWith(recipe, expect.any(Function));
+    expect(screen.getByDisplayValue("Hook title")).toBeTruthy();
+    expect(screen.getByDisplayValue("Hook description")).toBeTruthy();
+
+    await fireEvent.changeText(screen.getByDisplayValue("Hook title"), "New title");
+    await fireEvent.press(screen.getByText("Lunch"));
+    await fireEvent.changeText(screen.getByDisplayValue("Flour"), "Oats");
+    await fireEvent.changeText(screen.getByDisplayValue("Mix"), "Stir");
+    await fireEvent.press(screen.getByText("Save Changes"));
+
+    expect(form.setTitle).toHaveBeenCalledWith("New title");
+    expect(form.setSelectedTypeId).toHaveBeenCalledWith("2");
+    expect(form.updateIngredient).toHaveBeenCalledWith(0, "Oats");
+    expect(form.updateStep).toHaveBeenCalledWith(0, "Stir");
+    expect(form.validateForm).toHaveBeenCalledTimes(1);
+    expect(alert).toHaveBeenCalledWith("Validation Error", "Hook validation error");
+    expect(mockUpdateRecipe).not.toHaveBeenCalled();
+  });
+
   it("validates each required field and ignores empty ingredients and steps", async () => {
     const alert = jest.spyOn(Alert, "alert").mockImplementation(() => {});
     await render(<RecipeFormScreen />);
